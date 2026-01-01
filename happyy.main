@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy New Year 🎉</title>
+    <style>
+        body {
+            background: black;
+            color: yellow;
+            font-size: 30px;
+            text-align: center;
+            font-family: Arial;
+        }
+    </style>
+</head>
+<body>
+
+<script>
+    setInterval(() => {
+        document.body.innerHTML += "🎉 HAPPY NEW YEAR 🎉<br>";
+    }, 300);
+</script>
+
+</body>
+</html>
